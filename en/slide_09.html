@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, initial-scale=1.0">
+    <title>When to Use Which Protocol</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+    <style>
+        .font-funnel { font-family: 'Funnel Display', sans-serif; }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center bg-gray-100 font-funnel m-0 p-0">
+    <div class="slide-container relative w-[1280px] h-[720px] bg-[#0048FF] overflow-hidden flex flex-col text-white">
+        <div class="flex flex-col flex-1 px-[50px] pt-[20px] relative z-20">
+            <div class="w-full relative z-10">
+                <div class="flex justify-between items-center text-[15px] mx-auto">
+                    <div>2026</div>
+                    <div>- AI PROTOCOLS -</div>
+                    <div>TECH</div>
+                </div>
+                <div class="mx-auto h-[1px] outline-1 outline-white mt-[10px]"></div>
+            </div>
+            <div class="mt-[30px] mb-[30px]">
+                <h1 class="text-[48px] font-extrabold">When to Use Which Protocol</h1>
+            </div>
+            <div class="flex-1 flex gap-[40px] relative z-10">
+                <div class="flex-1 bg-white text-black p-[35px]">
+                    <h3 class="text-[28px] font-bold mb-[20px] text-[#0048FF]">Use A2A When...</h3>
+                    <ul class="space-y-[15px] text-[16px]">
+                        <li class="flex items-start gap-[10px]">
+                            <span>🤖</span>
+                            <span>Multiple agents need to collaborate</span>
+                        </li>
+                        <li class="flex items-start gap-[10px]">
+                            <span>🔄</span>
+                            <span>Agents from different vendors need to work together</span>
+                        </li>
+                        <li class="flex items-start gap-[10px]">
+                            <span>📋</span>
+                            <span>Task passing and coordination required</span>
+                        </li>
+                        <li class="flex items-start gap-[10px]">
+                            <span>⚡</span>
+                            <span>Real-time streaming updates needed</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="flex-1 bg-white text-black p-[35px]">
+                    <h3 class="text-[28px] font-bold mb-[20px] text-[#0048FF]">Use MCP When...</h3>
+                    <ul class="space-y-[15px] text-[16px]">
+                        <li class="flex items-start gap-[10px]">
+                            <span>🔌</span>
+                            <span>Single agent needs external tools/data</span>
+                        </li>
+                        <li class="flex items-start gap-[10px]">
+                            <span>🗄️</span>
+                            <span>Connect to databases, file systems, APIs</span>
+                        </li>
+                        <li class="flex items-start gap-[10px]">
+                            <span>🛡️</span>
+                            <span>Standardized, secure access needed</span>
+                        </li>
+                        <li class="flex items-start gap-[10px]">
+                            <span>♻️</span>
+                            <span>Swap models/tools without rewriting code</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-[25px] text-center">
+                <p class="text-[22px] font-bold">A2A = Agent ↔ Agent | MCP = Agent ↔ Infrastructure</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

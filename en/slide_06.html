@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, initial-scale=1.0">
+    <title>A2A Technical Stack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+    <style>
+        .font-funnel { font-family: 'Funnel Display', sans-serif; }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center bg-gray-100 font-funnel m-0 p-0">
+    <div class="slide-container relative w-[1280px] h-[720px] bg-white overflow-hidden flex flex-col">
+        <div class="flex flex-col flex-1 px-[50px] pt-[20px] relative z-20">
+            <div class="w-full relative z-10">
+                <div class="flex justify-between items-center text-[15px] mx-auto text-black">
+                    <div>2026</div>
+                    <div>- AI PROTOCOLS -</div>
+                    <div>TECH</div>
+                </div>
+                <div class="mx-auto h-[1px] outline-1 outline-black mt-[10px]"></div>
+            </div>
+            <div class="mt-[30px] mb-[30px]">
+                <h1 class="text-[48px] font-extrabold text-black">A2A Technical Stack</h1>
+            </div>
+            <div class="flex-1 flex gap-[30px] relative z-10">
+                <div class="flex-1 flex flex-col gap-[15px]">
+                    <div class="bg-[#0048FF] text-white p-[25px]">
+                        <h4 class="text-[22px] font-bold mb-[10px]">Transport Layer: HTTP</h4>
+                        <p class="text-[15px]">Plain old HTTP — any web server, API gateway, or infrastructure can host an A2A agent</p>
+                    </div>
+                    <div class="bg-[#0048FF] text-white p-[25px]">
+                        <h4 class="text-[22px] font-bold mb-[10px]">Data Format: JSON-RPC 2.0</h4>
+                        <p class="text-[15px]">Structured JSON payloads — language agnostic, widely supported</p>
+                    </div>
+                    <div class="bg-[#0048FF] text-white p-[25px]">
+                        <h4 class="text-[22px] font-bold mb-[10px]">Streaming: Server-Sent Events</h4>
+                        <p class="text-[15px]">For long-running jobs — push status updates and partial results in near real-time</p>
+                    </div>
+                </div>
+                <div class="w-[400px] bg-black text-white p-[30px] flex flex-col justify-center">
+                    <h4 class="text-[24px] font-bold mb-[20px]">Benefits</h4>
+                    <ul class="space-y-[12px] text-[16px]">
+                        <li>✓ Uses existing web infrastructure</li>
+                        <li>✓ Routing, security, load balancing</li>
+                        <li>✓ Logging and monitoring</li>
+                        <li>✓ Easy backend integration</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

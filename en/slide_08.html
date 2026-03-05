@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, initial-scale=1.0">
+    <title>MCP Primitives</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.min.js"></script>
+    <style>
+        .font-funnel { font-family: 'Funnel Display', sans-serif; }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center bg-gray-100 font-funnel m-0 p-0">
+    <div class="slide-container relative w-[1280px] h-[720px] bg-white overflow-hidden flex flex-col">
+        <div class="flex flex-col flex-1 px-[50px] pt-[20px] relative z-20">
+            <div class="w-full relative z-10">
+                <div class="flex justify-between items-center text-[15px] mx-auto text-black">
+                    <div>2026</div>
+                    <div>- AI PROTOCOLS -</div>
+                    <div>TECH</div>
+                </div>
+                <div class="mx-auto h-[1px] outline-1 outline-black mt-[10px]"></div>
+            </div>
+            <div class="mt-[25px] mb-[25px]">
+                <h1 class="text-[44px] font-extrabold text-black">MCP Primitives: Tools, Resources, Prompts</h1>
+            </div>
+            <div class="flex-1 grid grid-cols-3 gap-[25px] relative z-10">
+                <div class="bg-[#0048FF] text-white p-[30px] flex flex-col">
+                    <div class="text-[48px] mb-[15px]">🔧</div>
+                    <h3 class="text-[24px] font-bold mb-[10px]">Tools</h3>
+                    <p class="text-[15px] mb-[15px]">Functions the model can invoke</p>
+                    <ul class="space-y-[8px] text-[14px] mt-auto">
+                        <li>Search database</li>
+                        <li>Commit to code repo</li>
+                        <li>Call external API</li>
+                    </ul>
+                </div>
+                <div class="bg-[#0048FF] text-white p-[30px] flex flex-col">
+                    <div class="text-[48px] mb-[15px]">📄</div>
+                    <h3 class="text-[24px] font-bold mb-[10px]">Resources</h3>
+                    <p class="text-[15px] mb-[15px]">Things the model can read</p>
+                    <ul class="space-y-[8px] text-[14px] mt-auto">
+                        <li>Files</li>
+                        <li>Database records</li>
+                        <li>Live application state</li>
+                    </ul>
+                </div>
+                <div class="bg-[#0048FF] text-white p-[30px] flex flex-col">
+                    <div class="text-[48px] mb-[15px]">📝</div>
+                    <h3 class="text-[24px] font-bold mb-[10px]">Prompts</h3>
+                    <p class="text-[15px] mb-[15px]">Pre-built templates</p>
+                    <ul class="space-y-[8px] text-[14px] mt-auto">
+                        <li>Help model interact</li>
+                        <li>Standardized inputs</li>
+                        <li>Serve more efficiently</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-[20px] bg-black text-white p-[20px]">
+                <p class="text-[16px]"><strong>Architecture:</strong> MCP Host (AI app) → MCP Server (uniform interface) → Resources (filesystem, database, etc.)</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
